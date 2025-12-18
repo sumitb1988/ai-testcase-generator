@@ -1,0 +1,2 @@
+User should be able to log in using email and password.
+Invalid credentials should show an error message.
